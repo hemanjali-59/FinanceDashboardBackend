@@ -1,0 +1,415 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|c:\\users\\lenovo\\source\\repos\\financedashboardbackend\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|c:\\users\\lenovo\\source\\repos\\financedashboardbackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|c:\\users\\lenovo\\source\\repos\\financedashboardbackend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|c:\\users\\lenovo\\source\\repos\\financedashboardbackend\\financedashboardbackend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|solutionrelative:financedashboardbackend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|c:\\users\\lenovo\\source\\repos\\financedashboardbackend\\controllers\\financialrecordscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|solutionrelative:controllers\\financialrecordscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|c:\\users\\lenovo\\source\\repos\\financedashboardbackend\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|c:\\users\\lenovo\\source\\repos\\financedashboardbackend\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|solutionrelative:middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|c:\\users\\lenovo\\source\\repos\\financedashboardbackend\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|solutionrelative:controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|c:\\users\\lenovo\\source\\repos\\financedashboardbackend\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|solutionrelative:controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|c:\\users\\lenovo\\source\\repos\\financedashboardbackend\\services\\dashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|solutionrelative:services\\dashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|c:\\users\\lenovo\\source\\repos\\financedashboardbackend\\services\\financialrecordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|solutionrelative:services\\financialrecordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|c:\\users\\lenovo\\source\\repos\\financedashboardbackend\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|solutionrelative:services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|c:\\users\\lenovo\\source\\repos\\financedashboardbackend\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|solutionrelative:services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|c:\\users\\lenovo\\source\\repos\\financedashboardbackend\\helpers\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|solutionrelative:helpers\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|c:\\users\\lenovo\\source\\repos\\financedashboardbackend\\helpers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|solutionrelative:helpers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|c:\\users\\lenovo\\source\\repos\\financedashboardbackend\\dtos\\financialrecords\\updatefinancialrecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|solutionrelative:dtos\\financialrecords\\updatefinancialrecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|c:\\users\\lenovo\\source\\repos\\financedashboardbackend\\dtos\\financialrecords\\createfinancialrecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|solutionrelative:dtos\\financialrecords\\createfinancialrecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|c:\\users\\lenovo\\source\\repos\\financedashboardbackend\\dtos\\auth\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|solutionrelative:dtos\\auth\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|c:\\users\\lenovo\\source\\repos\\financedashboardbackend\\dtos\\auth\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|solutionrelative:dtos\\auth\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|c:\\users\\lenovo\\source\\repos\\financedashboardbackend\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|c:\\users\\lenovo\\source\\repos\\financedashboardbackend\\models\\financialrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|solutionrelative:models\\financialrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|c:\\users\\lenovo\\source\\repos\\financedashboardbackend\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|c:\\users\\lenovo\\source\\repos\\financedashboardbackend\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28E5F6E-1C1A-4E3F-9461-B825978B7A12}|FinanceDashboardBackend.csproj|solutionrelative:models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJ8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-04-03T12:02:15.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FinanceDashboardBackend",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\FinanceDashboardBackend.csproj",
+              "RelativeDocumentMoniker": "FinanceDashboardBackend.csproj",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\FinanceDashboardBackend.csproj",
+              "RelativeToolTip": "FinanceDashboardBackend.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-02T07:33:37.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAwHAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T07:11:19.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-02T07:10:52.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T07:10:12.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T07:09:45.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FinancialRecordsController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Controllers\\FinancialRecordsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FinancialRecordsController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Controllers\\FinancialRecordsController.cs",
+              "RelativeToolTip": "Controllers\\FinancialRecordsController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAqwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T07:09:26.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T07:09:04.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T07:08:35.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DashboardService.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Services\\DashboardService.cs",
+              "RelativeDocumentMoniker": "Services\\DashboardService.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Services\\DashboardService.cs",
+              "RelativeToolTip": "Services\\DashboardService.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T07:07:53.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FinancialRecordService.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Services\\FinancialRecordService.cs",
+              "RelativeDocumentMoniker": "Services\\FinancialRecordService.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Services\\FinancialRecordService.cs",
+              "RelativeToolTip": "Services\\FinancialRecordService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwFUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T07:07:31.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Services\\UserService.cs",
+              "RelativeToolTip": "Services\\UserService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T07:07:10.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Services\\AuthService.cs",
+              "RelativeToolTip": "Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T07:06:44.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "JwtHelper.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Helpers\\JwtHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\JwtHelper.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Helpers\\JwtHelper.cs",
+              "RelativeToolTip": "Helpers\\JwtHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:21:31.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PasswordHelper.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Helpers\\PasswordHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\PasswordHelper.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Helpers\\PasswordHelper.cs",
+              "RelativeToolTip": "Helpers\\PasswordHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:21:10.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UpdateFinancialRecordDto.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\DTOs\\FinancialRecords\\UpdateFinancialRecordDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\FinancialRecords\\UpdateFinancialRecordDto.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\DTOs\\FinancialRecords\\UpdateFinancialRecordDto.cs",
+              "RelativeToolTip": "DTOs\\FinancialRecords\\UpdateFinancialRecordDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:20:47.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CreateFinancialRecordDto.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\DTOs\\FinancialRecords\\CreateFinancialRecordDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\FinancialRecords\\CreateFinancialRecordDto.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\DTOs\\FinancialRecords\\CreateFinancialRecordDto.cs",
+              "RelativeToolTip": "DTOs\\FinancialRecords\\CreateFinancialRecordDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:20:22.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RegisterRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\DTOs\\Auth\\RegisterRequestDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Auth\\RegisterRequestDto.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\DTOs\\Auth\\RegisterRequestDto.cs",
+              "RelativeToolTip": "DTOs\\Auth\\RegisterRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:14:56.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\DTOs\\Auth\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Auth\\LoginRequestDto.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\DTOs\\Auth\\LoginRequestDto.cs",
+              "RelativeToolTip": "DTOs\\Auth\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:14:05.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:13:18.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FinancialRecord.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Models\\FinancialRecord.cs",
+              "RelativeDocumentMoniker": "Models\\FinancialRecord.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Models\\FinancialRecord.cs",
+              "RelativeToolTip": "Models\\FinancialRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:12:37.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:12:10.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "Models\\Role.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\FinanceDashboardBackend\\Models\\Role.cs",
+              "RelativeToolTip": "Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:11:45.371Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
